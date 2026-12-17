@@ -1,0 +1,1 @@
+<a href="<?php echo e(route('reset.password',['token'=>$token])); ?>">Reset Password</a><?php /**PATH C:\xampp\htdocs\all of projects\php\LARAVEL\Authentication\resources\views/emails/forget-password.blade.php ENDPATH**/ ?>
